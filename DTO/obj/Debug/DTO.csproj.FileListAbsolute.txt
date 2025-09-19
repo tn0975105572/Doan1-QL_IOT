@@ -1,0 +1,81 @@
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\DTO.dll
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\DTO.pdb
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\ClosedXML.dll
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\ExcelNumberFormat.dll
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\Irony.dll
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\SixLabors.Fonts.dll
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\System.Buffers.dll
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\System.IO.Packaging.dll
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\System.Memory.dll
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\XLParser.dll
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\ClosedXML.xml
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\ExcelNumberFormat.xml
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\SixLabors.Fonts.xml
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\System.Buffers.xml
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\System.IO.Packaging.xml
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\System.Memory.xml
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\obj\Debug\DTO.csproj.CopyComplete
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\obj\Debug\DTO.dll
+C:\Users\tn097\OneDrive\Máy tính\DoAn1_10122390\DTO\obj\Debug\DTO.pdb
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\DTO.dll
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\DTO.pdb
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\ClosedXML.dll
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\DocumentFormat.OpenXml.dll
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\ExcelNumberFormat.dll
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\Irony.dll
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\SixLabors.Fonts.dll
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Buffers.dll
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.IO.Packaging.dll
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Memory.dll
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Numerics.Vectors.dll
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\XLParser.dll
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\ClosedXML.xml
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\DocumentFormat.OpenXml.xml
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\ExcelNumberFormat.xml
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\SixLabors.Fonts.xml
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Buffers.xml
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.IO.Packaging.xml
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Memory.xml
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Numerics.Vectors.xml
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\obj\Debug\DTO.csproj.CopyComplete
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\obj\Debug\DTO.dll
+F:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\obj\Debug\DTO.pdb
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\DTO.dll
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\DTO.pdb
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\ClosedXML.dll
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\DocumentFormat.OpenXml.dll
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\ExcelNumberFormat.dll
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\Irony.dll
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\SixLabors.Fonts.dll
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Buffers.dll
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.IO.Packaging.dll
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Memory.dll
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Numerics.Vectors.dll
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\XLParser.dll
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\ClosedXML.xml
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\DocumentFormat.OpenXml.xml
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\ExcelNumberFormat.xml
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\SixLabors.Fonts.xml
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Buffers.xml
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.IO.Packaging.xml
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Memory.xml
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Numerics.Vectors.xml
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\obj\Debug\DTO.csproj.Up2Date
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\obj\Debug\DTO.dll
+E:\các btl đã làm các môn\Doan1\DoAn1_10122390\DTO\obj\Debug\DTO.pdb
